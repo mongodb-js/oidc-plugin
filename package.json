@@ -26,6 +26,7 @@
   "license": "Apache-2.0",
   "main": "dist/index.js",
   "exports": {
+    "types": "./index.d.ts",
     "require": "./dist/index.js",
     "import": "./dist/.esm-wrapper.mjs"
   },
